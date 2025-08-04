@@ -1,0 +1,168 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f7f8fa;
+}
+
+.divpr1 {
+  display: flex;
+  justify-content: space-around;
+  padding: 1rem;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.homepr1 {
+  margin-right: 1rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.imgpr1 {
+  height: 40px;
+  margin-left: auto;
+}
+
+.hmpr {
+  background-color: #F1F5F8;
+  height: 180px;
+}
+
+.h2pr {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #235275;
+  padding-top: 80px;
+  padding-left: 80px;
+}
+
+.container {
+  display: flex;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.divprfil {
+  flex: 0 0 250px;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.search {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #F1F5F8;
+}
+
+.btn button {
+  background-color: white;
+  border: none;
+  padding: 0.5rem 0;
+  cursor: pointer;
+  color: #0077cc;
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-size: 16px;
+}
+
+.btn button:hover {
+  color: #005fa3;
+}
+
+.box {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.card h4 {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.card p {
+  color: #444;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.dialog1{
+    width: 100%;
+    height: 100%;
+    border: 0.1px white solid;
+}
+
+.cent {
+    display: flex;
+    gap: 10px;
+  background-color: #F1F5F8;
+  height: 150px;
+  padding-top: 80px;
+  padding-left: 80px;
+  color: #005fa3;
+}
+
+.btnindialog{
+    background-color: #BA5D2C;
+    width: 150px;
+    height: 45px;
+    border-radius: 4px;
+    color: white;
+    border: none;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+
+
+.btncloseindialog{
+    background-color: rgb(240, 55, 55);
+    width: 150px;
+    height: 45px;
+    border-radius: 4px;
+    color: white;
+    border: none;
+    margin-top: 30px;
+    margin-left: 50px;
+    cursor: pointer;
+}
+
+.mag{
+  margin-left: 700px;
+}
+
+.dialogmagazin{
+  height: 100%;
+  left: 80%;
+  width: 20%;
+}
